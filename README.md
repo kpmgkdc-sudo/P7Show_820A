@@ -71,7 +71,10 @@ AIGC:
 gradlew.bat assembleDebug
 ```
 
-产物：`app/build/outputs/apk/debug/app-debug.apk`
+产物：`app/build/outputs/apk/debug/P7Show_<版本号>_820a.apk`
+（例如 `P7Show_2.0.3_820a.apk`；release 同名，位于 `outputs/apk/release/`）
+
+版本号与产物名同源：`app/build.gradle` 顶部的 `appVersionName` / `appVersionCode` 同时写入 `defaultConfig` 与产物文件名，改一处即可。
 
 也可直接用 Android Studio 打开本目录构建。
 
