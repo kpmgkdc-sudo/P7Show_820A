@@ -1,0 +1,57 @@
+# ========== 构建产物与缓存 ==========
+build/
+app/build/
+.gradle/
+.cxx/
+.kotlin/
+captures/
+out/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ========== 本地配置（与机器相关，不应上传）==========
+local.properties
+gradle.properties.local
+keystore.properties
+*.jks
+*.keystore
+
+# ========== IDE ==========
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+.externalNativeBuild/
+
+# ========== 编辑器 / 工具临时文件 ==========
+*~
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.bak_*
+*.orig
+*.rej
+*.log
+*.hprof
+.backup/
+
+# ========== Python 缓存（tools/ 下的离线校验脚本）==========
+__pycache__/
+*.py[cod]
+
+# ========== 操作系统 ==========
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+
+# ========== 开发过程文档（内部设计稿与实施计划，不随仓库发布）==========
+superpowers/
